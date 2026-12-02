@@ -1451,6 +1451,32 @@ h1, h2, h3, h4 {
   font-size: 0.85rem;
   color: var(--texto-suave);
 }
+/* Marca d'água do desenvolvedor */
+.rodape__base {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  text-align: center;
+}
+.rodape__base .marca-dev { font-size: 0.8rem; opacity: 0.8; transition: opacity var(--trans); }
+.rodape__base .marca-dev:hover { opacity: 1; }
+.rodape__base .marca-dev a {
+  color: var(--ouro-claro);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--trans);
+}
+.rodape__base .marca-dev a:hover { color: var(--marfim); }
+
+@media (min-width: 768px) {
+  .rodape__base {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
 @media (min-width: 800px) {
   .rodape__grid { grid-template-columns: 1.4fr 0.8fr 1.3fr; gap: 3rem; }
 }
